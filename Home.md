@@ -51,7 +51,7 @@ Next we verify the COM port
 press Start Run and type  “cmd”, enter
 You will get a DOS box, then type in c:/mode, enter
 
-![](D:\Engineering\Talking Electronics\tecBANG\1.png)
+
 
 Bitbang
 
@@ -132,3 +132,4 @@ For the XCALL instruction the host sends the 03 code followed by two bytes for t
  
 
 
+![](\\Engineering\Talking Electronics\tecBANG\1.png)
