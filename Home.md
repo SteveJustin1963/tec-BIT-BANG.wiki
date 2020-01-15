@@ -47,6 +47,11 @@ We take and adapt bitbanging from Ganssle and ide in oshonsoft.
 
 We setup a serial TTY app ( there are many) on the PC, we use PUTTY and interface it to the TEC1 via a serial cable. My Win7 PC does not have a dedicated COM port with RS232 and besides those voltages are not TTL, this would need a “level shifter to convert TTL to RS-232 with a MAX232 chip”. We can skip this and just use a USB-TTL cable, that has a built in PL2303TA USB to Serial Bridge Controller. We can add current limit resistors for protection if needed. My cable from Ebay has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. Others may have extra wires for RTS, CTS, DSR etc. When this cable is pushed into the USB port, Win7 will find and install a driver for it.
 
+Next we verify the COM port
+press Start Run and type  “cmd”, enter
+You will get a DOS box, then type in c:/mode, enter
+
+![]("D:\Engineering\Talking Electronics\tecBANG\1.png")
 
 Bitbang
 
