@@ -128,4 +128,5 @@ For the XCALL instruction the host sends the 03 code followed by two bytes for t
 ===
 
 
- ![](http://www.z80.info/gfx/jmz80cpu.gif)
+![](https://drive.google.com/open?id=1u4ePsnHRFcCkfiYeWJQMb1QTHi2t6afZ)
+![](https://drive.google.com/open?id=1v6QjhGNEqYiy77-xE-VoMVeEdNBiDWD_)
