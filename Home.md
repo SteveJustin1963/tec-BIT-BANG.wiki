@@ -3,26 +3,26 @@ Welcome to the 16.2-tecBang wiki!
 Bit Bang Serial without UART. use a free port and  USB to TTL serial converter cables. 
 FT232R chip is in cable. 
 
-Abstract
+## Abstract
 Bit bang serial, serial without hardware
 
-Introduction
+## Introduction
 Adapt article from www.ganssle.com/articles/auart.htm for the TEC-1
 
-Observe and Question 
+## Observe and Question 
 Transfer hex easier than keypad
 How to transfer IDE code to TEC1 ?
 
-Theory
+## Theory
 uploading via serial port
 A half duplex input only serial with uploaded copes code to memory
 Then when addgogo, then start proper bitbang.	
 
-Predict
+## Predict
 Try bit-bang serial with UART, this overcomes initial step of getting code into tec1. After code loaded, start from add, go, go. 
 
 
-Method
+## Method
 Need bit bang code with simple uploader. 
 The TEC1 is an assembler based machine and needs compiled code to run. Code can be generated a number of ways:
 Hand assembled opcodes
@@ -32,7 +32,7 @@ IDE for C, eg SDCC (Small Device C Compiler), etc
 
 
 
-References:
+## References:
 
 
 https://www.chiark.greenend.org.uk/~sgtatham/putty/
@@ -90,26 +90,26 @@ Press tec1 to start read
 Send hex via terminal
 Later send Firth of Forth, next project 
 
-Test
+## Test
 
-Report, figures, tables
+## Report, figures, tables
 
-Results
+## Results
 
-Discuss objectively, scientific significance 
+## Discuss objectively, scientific significance 
 
-Conclusion 
+## Conclusion 
 
-Acknowledgements
+## Acknowledgements
 
-References
+## References
 www.ganssle.com/articles/auart.htm
 www.oshonsoft.com/z80.html 
 www.asm.80.com
 
 
 
-Iterate, new hypotheses or predictions
+## Iterate, new hypotheses or predictions
 3ins4th
 3 token control
 These 3-instructions are a pre-Forth; a tokenized instructions set to allow any host to interact with the TEC1. 
@@ -127,6 +127,3 @@ For the XCALL instruction the host sends the 03 code followed by two bytes for t
 
 ===
 
-
-![](https://drive.google.com/open?id=1u4ePsnHRFcCkfiYeWJQMb1QTHi2t6afZ)
-![](https://drive.google.com/open?id=1v6QjhGNEqYiy77-xE-VoMVeEdNBiDWD_)
