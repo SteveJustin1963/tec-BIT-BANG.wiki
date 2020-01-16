@@ -4,10 +4,13 @@ Bit Bang Serial without UART. use a free port and  USB to TTL serial converter c
 FT232R chip is in cable. 
 
 ## Abstract
-Bit bang serial, serial without hardware
+Bitbang serial without hardware
 
 ## Introduction
-Adapt article from www.ganssle.com/articles/auart.htm for the TEC-1
+use serial for io
+use for bootloader
+
+
 
 ## Observe and Question 
 Transfer hex easier than keypad
