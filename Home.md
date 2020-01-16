@@ -8,6 +8,7 @@ Bitbang serial without hardware
 
 ## Introduction
 use serial for io
+
 use for bootloader
 
 
