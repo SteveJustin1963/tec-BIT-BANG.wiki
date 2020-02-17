@@ -7,7 +7,7 @@ FT232R chip is in cable.
 Bitbang serial, TTL, Serial, Bootload
 
 ## Introduction
-Bitbang serial without hardware
+Bitbang serial without hardware based on http://www.ganssle.com/articles/auart.htm
 
 
 ## Observe and Question 
