@@ -68,7 +68,6 @@ https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
 
 http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
 
-http://pygmy.utoh.org/3ins4th.html
 
 http://www.oshonsoft.com/z80.html 
 
@@ -88,6 +87,8 @@ write code loader in forth
 Look at how RC2014 does hex load over serial 
 
 ### 3ins4th
+http://pygmy.utoh.org/3ins4th.html
+
 3 token control
 These 3-instructions are a pre-Forth; a tokenized instructions set to allow any host to interact with the TEC1. 
 The host sends a single byte code to the TEC1. 
