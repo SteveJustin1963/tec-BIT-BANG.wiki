@@ -7,11 +7,6 @@ FT232R chip is in cable.
 Bitbang serial without hardware
 
 ## Introduction
-use serial for io
-
-use for bootloader
-
-use for token control
 
 
 
@@ -32,11 +27,30 @@ IDE for C, eg SDCC (Small Device C Compiler), etc
 
 
 ## Predict
-Try bit-bang serial with UART, this overcomes initial step of getting code into tec1. After code loaded, start from add, go, go. 
 
 
 ## Method
+We setup a serial TTY app ( there are many) on the PC, we use PUTTY and interface it to the TEC1 via a serial cable. My Win7 PC does not have a dedicated COM port with RS232 and besides those voltages are not TTL, this would need a “level shifter to convert TTL to RS-232 with a MAX232 chip”. We can skip this and just use a USB-TTL cable, that has a built in PL2303TA USB to Serial Bridge Controller. We can add current limit resistors for protection if needed. My cable from Ebay has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. Others may have extra wires for RTS, CTS, DSR etc. When this cable is pushed into the USB port, Win7 will find and install a driver for it.
 
+Next we verify the COM port
+press Start Run and type  “cmd”, enter
+You will get a DOS box, then type in c:/mode, enter
+
+
+Enter hex into TEC1 keypad (add to ROM ?)
+Or via bennvenn.myshopify.com/pages/eprom-emulator
+Add RAM stack
+Connect USB-TTL to PC 
+Auto install win drivers
+Install PUTTY on PC
+Do loopback test TX to RX
+Connect TTL end to TEC1
+Upload HEX via serial
+
+download them with tokens; 
+fetch a byte, 
+store byte 
+run [those] subroutine 
 
 
 
@@ -55,44 +69,11 @@ http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
 
 http://pygmy.utoh.org/3ins4th.html
 
-We take and adapt bitbanging from Ganssle and ide in oshonsoft. 
+http://www.oshonsoft.com/z80.html 
+http://www.asm.80.com
 
-We setup a serial TTY app ( there are many) on the PC, we use PUTTY and interface it to the TEC1 via a serial cable. My Win7 PC does not have a dedicated COM port with RS232 and besides those voltages are not TTL, this would need a “level shifter to convert TTL to RS-232 with a MAX232 chip”. We can skip this and just use a USB-TTL cable, that has a built in PL2303TA USB to Serial Bridge Controller. We can add current limit resistors for protection if needed. My cable from Ebay has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. Others may have extra wires for RTS, CTS, DSR etc. When this cable is pushed into the USB port, Win7 will find and install a driver for it.
-
-Next we verify the COM port
-press Start Run and type  “cmd”, enter
-You will get a DOS box, then type in c:/mode, enter
-
-
-
-Bitbang
-
-IDE
-
-www.oshonsoft.com/z80.html or www.asm.80.com
-
-Choose TEC1 port number and bit mask 
-
-Mod source, choose port and BAUD
-
-Debounce IO
-
+## Debounce IO
 http://labs.domipheus.com/blog/teensy-z80-part-1-intro-memory-serial-io-and-display/
-
-Enter hex into TEC1 keypad (add to ROM ?)
-Or via bennvenn.myshopify.com/pages/eprom-emulator
-Add RAM stack
-Connect USB-TTL to PC 
-Auto install win drivers
-Install PUTTY on PC
-Do loopback test TX to RX
-Connect TTL end to TEC1
-Upload HEX via serial
-
-download them with tokens; 
-fetch a byte, 
-store byte 
-run [those] subroutine 
 
 Similar to RC2014 
 serial upload of hex and run code
