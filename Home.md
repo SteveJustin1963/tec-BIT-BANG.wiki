@@ -38,17 +38,6 @@ store byte
 run [those] subroutine 
 
 
-
-## References:
-
-
-controls - BBSC
-Link USB-TTL to free port on TEC1
-Run  code
-Press tec1 to start read
-Send hex via terminal
-Later send Firth of Forth, next project 
-
 ## Test
 
 ## Report, figures, tables
@@ -91,6 +80,9 @@ https://github.com/postfalk/z80/blob/master/z80asm/bootloader.asm
 
 
 ## Iterate, new hypotheses or predictions
+
+### Firth of Forth
+write code loader in forth
 
 ### RC2014
 Look at how RC2014 does hex load over serial 
