@@ -56,25 +56,6 @@ run [those] subroutine
 
 ## References:
 
-2019 "Jim Robertson ... Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC and actually had bi-directional bit-banged comms support at multiple baud rates. Therefore these things can be added to any revision without claims that it defeats the legacy scope of the TEC. ... Unfortunately, the source code is actually a barebones reconstruction from a disassembler and lacks comments. However, I tend to be able to read assembler as easy as plain English so it should be fun going through it all again. (Should I mention that I'm somewhat dyslexic?) :) I also found code that reminded me that I had plans to replace the EPROM with an EEPROM and so that new monitors could be "flashed" onboard the TEC. No UV eraser or, ahem, screwdriver required. There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. Anyway, I've only glanced at the code so it all awaits a detailed review when I get home. Should be interesting!"
-
-https://www.chiark.greenend.org.uk/~sgtatham/putty/
-
-
-http://www.interfacebus.com/Design_Connector_RS232.html
-
-https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
-
-http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
-
-http://pygmy.utoh.org/3ins4th.html
-
-http://www.oshonsoft.com/z80.html 
-http://www.asm.80.com
-
-## Debounce IO
-http://labs.domipheus.com/blog/teensy-z80-part-1-intro-memory-serial-io-and-display/
-
 Similar to RC2014 
 serial upload of hex and run code
 
@@ -98,6 +79,26 @@ Later send Firth of Forth, next project
 ## Acknowledgements
 
 ## References
+
+2019 "Jim Robertson ... Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC and actually had bi-directional bit-banged comms support at multiple baud rates. Therefore these things can be added to any revision without claims that it defeats the legacy scope of the TEC. ... Unfortunately, the source code is actually a barebones reconstruction from a disassembler and lacks comments. However, I tend to be able to read assembler as easy as plain English so it should be fun going through it all again. (Should I mention that I'm somewhat dyslexic?) :) I also found code that reminded me that I had plans to replace the EPROM with an EEPROM and so that new monitors could be "flashed" onboard the TEC. No UV eraser or, ahem, screwdriver required. There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. Anyway, I've only glanced at the code so it all awaits a detailed review when I get home. Should be interesting!"
+
+https://www.chiark.greenend.org.uk/~sgtatham/putty/
+
+
+http://www.interfacebus.com/Design_Connector_RS232.html
+
+https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
+
+http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
+
+http://pygmy.utoh.org/3ins4th.html
+
+http://www.oshonsoft.com/z80.html 
+http://www.asm.80.com
+
+## Debounce IO
+http://labs.domipheus.com/blog/teensy-z80-part-1-intro-memory-serial-io-and-display/
+
 www.ganssle.com/articles/auart.htm
 www.oshonsoft.com/z80.html 
 www.asm.80.com
