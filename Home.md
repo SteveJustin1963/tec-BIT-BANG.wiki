@@ -16,19 +16,13 @@ use for token control
 
 
 ## Observe and Question 
-Transfer hex easier than keypad
-How to transfer IDE code to TEC1 ?
+Transfer hex easier than keypad, How to transfer IDE code to TEC1 ?
 
 ## Theory
 uploading via serial port
 A half duplex input only serial with uploaded copes code to memory
-Then when addgogo, then start proper bitbang.	
+Then when add go go, then start proper bitbang.	
 
-## Predict
-Try bit-bang serial with UART, this overcomes initial step of getting code into tec1. After code loaded, start from add, go, go. 
-
-
-## Method
 Need bit bang code with simple uploader. 
 The TEC1 is an assembler based machine and needs compiled code to run. Code can be generated a number of ways:
 Hand assembled opcodes
@@ -37,16 +31,28 @@ IDE for C, eg SDCC (Small Device C Compiler), etc
 
 
 
+## Predict
+Try bit-bang serial with UART, this overcomes initial step of getting code into tec1. After code loaded, start from add, go, go. 
+
+
+## Method
+
+
+
 
 ## References:
 
 2019 "Jim Robertson ... Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC and actually had bi-directional bit-banged comms support at multiple baud rates. Therefore these things can be added to any revision without claims that it defeats the legacy scope of the TEC. ... Unfortunately, the source code is actually a barebones reconstruction from a disassembler and lacks comments. However, I tend to be able to read assembler as easy as plain English so it should be fun going through it all again. (Should I mention that I'm somewhat dyslexic?) :) I also found code that reminded me that I had plans to replace the EPROM with an EEPROM and so that new monitors could be "flashed" onboard the TEC. No UV eraser or, ahem, screwdriver required. There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. Anyway, I've only glanced at the code so it all awaits a detailed review when I get home. Should be interesting!"
+
 https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
 
 http://www.interfacebus.com/Design_Connector_RS232.html
+
 https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
+
 http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
+
 http://pygmy.utoh.org/3ins4th.html
 
 We take and adapt bitbanging from Ganssle and ide in oshonsoft. 
@@ -62,13 +68,15 @@ You will get a DOS box, then type in c:/mode, enter
 Bitbang
 
 IDE
- www.oshonsoft.com/z80.html or www.asm.80.com
+
+www.oshonsoft.com/z80.html or www.asm.80.com
 
 Choose TEC1 port number and bit mask 
 
 Mod source, choose port and BAUD
 
 Debounce IO
+
 http://labs.domipheus.com/blog/teensy-z80-part-1-intro-memory-serial-io-and-display/
 
 Enter hex into TEC1 keypad (add to ROM ?)
