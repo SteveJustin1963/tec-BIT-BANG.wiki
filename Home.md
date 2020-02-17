@@ -4,38 +4,23 @@ Bit Bang Serial without UART. use a free port and  USB to TTL serial converter c
 FT232R chip is in cable. 
 
 ## Abstract
-Bitbang serial without hardware
+Bitbang serial, TTL, Serial, Bootload
 
 ## Introduction
-
+Bitbang serial without hardware
 
 
 ## Observe and Question 
-Transfer hex easier than keypad, How to transfer IDE code to TEC1 ?
+File transfer hex easier than manual entry on keypad. How to transfer code to TEC1?
 
 ## Theory
-uploading via serial port
-A half duplex input only serial with uploaded copes code to memory
-Then when add go go, then start proper bitbang.	
-
-Need bit bang code with simple uploader. 
-The TEC1 is an assembler based machine and needs compiled code to run. Code can be generated a number of ways:
-Hand assembled opcodes
-IDE for ASM, such as oshonsoft, http://asm80.com, TASM, etc
-IDE for C, eg SDCC (Small Device C Compiler), etc 
-
-
-
+Need bit bang code with simple uploader, uploading via serial port, but no serial port on basic TEC-1. Therefore enter small amount of code via hex keypad to run bitbang serial and intel hex transfer.
+ 
 ## Predict
 
 
 ## Method
-We setup a serial TTY app ( there are many) on the PC, we use PUTTY and interface it to the TEC1 via a serial cable. My Win7 PC does not have a dedicated COM port with RS232 and besides those voltages are not TTL, this would need a “level shifter to convert TTL to RS-232 with a MAX232 chip”. We can skip this and just use a USB-TTL cable, that has a built in PL2303TA USB to Serial Bridge Controller. We can add current limit resistors for protection if needed. My cable from Ebay has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. Others may have extra wires for RTS, CTS, DSR etc. When this cable is pushed into the USB port, Win7 will find and install a driver for it.
-
-Next we verify the COM port
-press Start Run and type  “cmd”, enter
-You will get a DOS box, then type in c:/mode, enter
-
+Run TTY app on pC eg PUTTY through USB to TTL serial cable (PL2303TA USB to Serial Bridge Controller). This is a cheap ebay item. Has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. No need for a “level shifter to convert RS-232 to TTL with a MAX232 chip. We can add current limit resistors for protection if needed.  Others may have extra wires for RTS, CTS, DSR etc. Ignore these. Win-7/10 wil auto load driver for it. Device manager will show new com-port. Verify; Run and type  “cmd”, enter, type in c:/mode, enter. 
 
 Enter hex into TEC1 keypad (add to ROM ?)
 Or via bennvenn.myshopify.com/pages/eprom-emulator
@@ -56,8 +41,6 @@ run [those] subroutine
 
 ## References:
 
-Similar to RC2014 
-serial upload of hex and run code
 
 controls - BBSC
 Link USB-TTL to free port on TEC1
@@ -106,7 +89,11 @@ https://github.com/postfalk/z80/blob/master/z80asm/bootloader.asm
 
 
 ## Iterate, new hypotheses or predictions
-3ins4th
+
+### RC2014
+Look at how RC2014 does hex load over serial 
+
+### 3ins4th
 3 token control
 These 3-instructions are a pre-Forth; a tokenized instructions set to allow any host to interact with the TEC1. 
 The host sends a single byte code to the TEC1. 
@@ -121,5 +108,4 @@ Upon receiving the 01 code the TEC1 executes the XC@ instruction, which collects
 The XC! instruction works similarly. The host sends the 02 code followed by two bytes for the address and one byte for the value to be stored. 
 For the XCALL instruction the host sends the 03 code followed by two bytes for the address. Using the XC! instruction you can download short subroutines for testing, or long programs if the target has enough RAM., or program onboard EEPROM if present. Once the routine is downloaded, the host can send the XCALL instruction to cause the TEC1 to jump to the newly downloaded routine. If the routine ends with a return instruction (RTS) then control will automatically return to the 3-instruction monitor.”
 
-===
-
+### ?
