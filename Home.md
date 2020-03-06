@@ -17,17 +17,24 @@ Need bit bang code with simple uploader, uploading via serial port, but no seria
 
 
 ## Method
-
-Use a free IO line and USB-TTL cable with embedded FT232R chip. Bit Bang Serial without UART, use a free port and USB to TTL serial converter cables. FT232R chip is in cable. 
-
-Run TTY app on PC eg PUTTY through USB to TTL serial cable (PL2303TA USB to Serial Bridge Controller). This is a cheap ebay item. Has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. No need for a “level shifter to convert RS-232 to TTL with a MAX232 chip. We can add current limit resistors for protection if needed.  Others may have extra wires for RTS, CTS, DSR etc. Ignore these. Win-7/10 wil auto load driver for it. Device manager will show new com-port. Verify; Run and type  “cmd”, enter, type in c:/mode, enter. 
-
-Enter hex into TEC1 keypad (add to ROM ?)
-Or via bennvenn.myshopify.com/pages/eprom-emulator
-Add RAM stack
-Connect USB-TTL to PC 
-Auto install win drivers
-Install PUTTY on PC
+### HW
+(PL2303TA USB to Serial Bridge Controller). 
+ * This is a cheap ebay item. Has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. No need for a “level shifter to convert RS-232 to TTL with a MAX232 chip. 
+ * We can add current limit resistors for protection if needed.  
+ * Others may have extra wires for RTS, CTS, DSR etc. Ignore thes
+### Steps
+1. Source code for Bit Bang Serial without UART, code ?
+2. Add RAM, https://github.com/SteveJustin1963/tec-RAM-STACK
+3. Locate free IO line and change .equ in code to match port
+4. use USB-TTL cable (embedded FT232R chip is inside cable) 
+ * Win-7/10 will auto load drivers for it. 
+ * Device manager will show new com-port. 
+ * Verify; win enter "cmd" [dos box] then "mode", see op
+5. Run TTY app on PC eg PUTTY, link to com port of USB-TTL-cable e. 
+5. Enter tec-BANG code 
+ * via hex TEC-1 hex pad (or add to ROM)
+ * or via https://github.com/SteveJustin1963/tec-EMU-BG
+6
 Do loopback test TX to RX
 Connect TTL end to TEC1
 Upload HEX via serial
