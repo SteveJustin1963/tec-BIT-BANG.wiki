@@ -19,7 +19,7 @@ Need bit bang code with simple uploader, uploading via serial port, but no seria
 ## Method
 1.HW
  * USB-TTL cable (has FT232R or PL2303TA) get from ebay
-  * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+   * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
  * add current limit resistors if needed, can ignore
  * PnP loads drivers, verify; see device manager or >cmd >mode 
  * Loopback test, load putty or tty, link TX-RX (white green) cable putty 
