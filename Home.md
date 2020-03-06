@@ -1,10 +1,7 @@
 # tec-BANG
 
-## Abstract
-A Bit Bang Serial for the TEC-1 (without UART) and hex transfer program.
-
 ## Introduction
-Bitbang serial without hardware based on http://www.ganssle.com/articles/auart.htm
+Bit Bang Serial code plus hex transfer program (raw or Intel), for the TEC-1 without UART. Concept from http://www.ganssle.com/articles/auart.htm
 
 
 ## Observe and Question 
@@ -65,11 +62,13 @@ Jim Robertson
 
 ## References
 
-https://github.com/SteveJustin1963/tec-PPI
+https://en.wikipedia.org/wiki/Bit_banging
 
 http://www.ganssle.com/articles/auart.htm
 
-https://en.wikipedia.org/wiki/Bit_banging
+RC2014 https://github.com/RC2014Z80/RC2014/tree/master/BASIC-Programs/hexload
+
+https://github.com/SteveJustin1963/tec-PPI
 
 https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
@@ -79,10 +78,6 @@ https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
 
 http://pages.cs.wisc.edu/~bolo/shipyard/3ins4th.html
 
-http://www.oshonsoft.com/z80.html 
-
-http://www.asm.80.com
-
 http://labs.domipheus.com/blog/teensy-z80-part-1-intro-memory-serial-io-and-display/
 
 https://github.com/postfalk/z80/blob/master/z80asm/bootloader.asm
@@ -90,13 +85,8 @@ https://github.com/postfalk/z80/blob/master/z80asm/bootloader.asm
 https://raspberrypi.stackexchange.com/questions/1987/can-raspberry-pi-reliably-bit-bang-a-9600-baud-serial-and-is-there-example-code
 
 ## Iterate, new hypotheses or predictions
+1. rewrite in Forth
+2. alternative https://github.com/SteveJustin1963/tec-BOOT
 
-### Firth of Forth
-write code loader in forth
-
-### RC2014
-https://github.com/RC2014Z80/RC2014/tree/master/BASIC-Programs/hexload
-
-Look at how RC2014 does hex load over serial 
 
  
