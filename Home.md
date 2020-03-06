@@ -17,25 +17,25 @@ Need bit bang code with simple uploader, uploading via serial port, but no seria
 
 
 ## Method
-### HW
-(PL2303TA USB to Serial Bridge Controller). 
- * This is a cheap ebay item. Has 4 wires; Red=+5V, Black=GND, White=RXD and Green=TXD. No need for a “level shifter to convert RS-232 to TTL with a MAX232 chip. 
- * We can add current limit resistors for protection if needed.  
- * Others may have extra wires for RTS, CTS, DSR etc. Ignore thes
+1.HW
+ * USB-TTL cable (has FT232R or PL2303TA)
+  * ebay, 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+ * add current limit resistors if needed, can ignore
+ * PnP loads drivers, verify; see device manager or >cmd >mode 
+ * Loopback test, load putty or tty, link TX-RX (white green) cable putty 
+ 4. run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
+ 
+
+* or true serial-serial, use MAX232 chip 
+  
 ### Steps
-1. Source code for Bit Bang Serial without UART, code ?
-2. Add RAM, https://github.com/SteveJustin1963/tec-RAM-STACK
-3. Locate free IO line and change .equ in code to match port
-4. use USB-TTL cable (embedded FT232R chip is inside cable) 
- * Win-7/10 will auto load drivers for it. 
- * Device manager will show new com-port. 
- * Verify; win enter "cmd" [dos box] then "mode", see op
-5. Run TTY app on PC eg PUTTY, link to com port of USB-TTL-cable e. 
-5. Enter tec-BANG code 
- * via hex TEC-1 hex pad (or add to ROM)
+1. Source code for Bit Bang Serial without UART (unfinsihed project)
+2. Add RAM stack, https://github.com/SteveJustin1963/tec-RAM-STACK
+3. Locate free IO line, and .equ in code to match port
+
+5. Enter hex code into TEC-1 (furuture ROM ?) 
  * or via https://github.com/SteveJustin1963/tec-EMU-BG
 6
-Do loopback test TX to RX
 Connect TTL end to TEC1
 Upload HEX via serial
 
