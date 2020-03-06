@@ -8,10 +8,10 @@ Bitbang serial without hardware based on http://www.ganssle.com/articles/auart.h
 
 
 ## Observe and Question 
-File transfer hex easier than manual entry on keypad. How to transfer code to TEC1?
+File transfer hex easier than manual keypad entry. But how to transfer code to TEC1?
 
 ## Theory
-Need bit bang code with simple uploader, uploading via serial port, but no serial port on basic TEC-1. Therefore enter small amount of code via hex keypad to run bitbang serial and intel hex transfer.
+Simplest, use bit bang code plus and uploader, via virtual serial port. Can add UART chip to TEC-1 later. Therefore enter small amount of code via hex keypad to run bitbang serial and intel hex transfer.
  
 ## Predict
 
@@ -22,8 +22,8 @@ Need bit bang code with simple uploader, uploading via serial port, but no seria
    * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
  * add current limit resistors if needed, can ignore
  * PnP loads drivers, verify; see device manager or >cmd >mode 
- * Loopback test, load putty or tty, link TX-RX (white green) cable putty 
- 4. run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
+ * Loopback test, load putty or tty, link TX-RX (white green) cable, typing should echo to screen
+ 4. connect cable to 2 free ports on TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
  
 
 * or true serial-serial, use MAX232 chip 
