@@ -72,6 +72,8 @@ https://github.com/SteveJustin1963/tec-PPI
 
 https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
+https://sourceforge.net/projects/realterm/files/Realterm/2.0.0.70/
+
 http://www.interfacebus.com/Design_Connector_RS232.html
 
 https://cdn-shop.adafruit.com/datasheets/DS_PL2303TA_d20120504.pdf
