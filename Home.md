@@ -29,6 +29,22 @@ examples
 
 
 
+## serial uses
+* intel hex file uploader
+  * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
+  * RS2014
+  * https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
+* 3 token forth, https://github.com/SteveJustin1963/tec-3RS
+* serial to firth of forth
+* stream data from app into serial
+* data logging
+* serial video, https://github.com/SteveJustin1963/tec-EYE
+* data logging, https://github.com/SteveJustin1963/tec-DATA-LOG
+* ppp protocol, https://github.com/SteveJustin1963/tec-TCPIP
+* DCE serial device w/r/control
+* digital radio tx, https://github.com/SteveJustin1963/tec-RTTY
+
+
 
 ## Method
 1.HW
