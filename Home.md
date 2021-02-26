@@ -42,12 +42,14 @@ terminal > ascii > binary> latch > BB > buffer
 
 
 ## Method
-1.HW
- * USB-TTL cable (has FT232R or PL2303TA) get from ebay
-   * 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
- * add current limit resistors if needed, can ignore
- * PnP loads drivers, verify; see device manager or >cmd >mode 
- * Loopback test, load putty or tty, link TX-RX (white green) cable, typing should echo to screen
+test between ibm and tec1, get a USB-TTL cable 
+* has FT232R or PL2303TA inside cable, get from ebay, etc
+* it has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+* add current limit resistors if needed, but can ignore for 5v system
+* when u plug it into usb port, the pnp code loads drivers, so verifyu can see it with windows device manager or c:\cmd, then mode <cr>. 
+* do a loop-back test, so ur terminal app like putty or tty, short link TX-RX, ie white to green pins, and type anything, it should echo to screen
+
+
  4. connect cable to 2 free ports on TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
  
 
