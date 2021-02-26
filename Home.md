@@ -1,33 +1,28 @@
 doc not finished
 
 ## Introduction
-the tec1 could benefit alot from adding a serial port. a minimalist way is to use bit-banging, emulating a uart in software over 2 data pins on a latch. 
+the tec1 benefits from adding a serial port, as first seen on the DAT add on; a simple bit-bang that emulates an asynchronous block at 2400 baud. input is clipped between two diodes and comes in on a latch, output is is on the speaker bit
 
 ## Observe and Question 
-the tec1 has no serial port, can bit-banging be done minimally? are the benefits acceptable compared to using a uart.
+with bit-banging done minimally, can we 
+* go faster? 
+* can it to work with other apps, such as forth, 
+* range of apps to work with
+* when do we need to swap to a uart? 
+* compare to other bit bangs.
 
 
 ## Theory
 https://en.wikipedia.org/wiki/Bit_banging
 
-termnal > ascii > ttl > latch > bit/time/loop > byte > hex or ascii > code
-
-
-bit bang code plus an uploader, via virtual serial port. 
-Can add UART chip to TEC-1 later. 
-Therefore enter small amount of code via hex keypad to run bitbang serial and intel hex transfer.
- 
-## Predict
-* serial hex transfer to and from memory  
-* serial for apps
-* serial for forth
-
-examples  
+terminal > ascii > binary> latch > byte > buffer
+## code examples  
+* tec_times 1990, serial, https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
 * Southern Cross Computer (tec-1 clone) bitbang code
-* tec_times 1990, serial loader
 * bitbang from http://www.ganssle.com/articles/auart.htm
+* RS2014
 
-
+## Predict
 
 ## serial uses
 * intel hex file uploader
