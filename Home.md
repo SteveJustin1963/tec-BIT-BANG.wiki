@@ -3,6 +3,9 @@ doc not finished
 ## Introduction
 the tec1 benefits from adding a serial port, as first seen on the DAT add on; a simple bit-bang that emulates an asynchronous block at 2400 baud. input is clipped between two diodes and comes in on a latch, output is on the speaker bit
 
+## Literature Review
+https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
+
 ## Observe and Question 
 with bit-banging done minimally, can we 
 * go faster? 
@@ -12,19 +15,32 @@ with bit-banging done minimally, can we
 * compare to other bit bangs.
 
 
-## Theory
-https://en.wikipedia.org/wiki/Bit_banging
-
+## Theory - Testable
 terminal > ascii > binary> serial > latch > BB > buffer
 
 ## code examples  
-* tec_times 1990, serial, https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
+* tec_times 1990, serial, 
 * Southern Cross Computer (tec-1 clone) bitbang code
 * bitbang from http://www.ganssle.com/articles/auart.htm
 * RS2014
 
-## Predict
+## Prediction
 
+
+## Method
+
+test cable
+* get a USB-TTL cable 
+* has FT232R or PL2303TA inside cable, get from ebay, etc
+* it has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
+* add current limit resistors if needed, but can ignore for 5v system
+* when u plug it into usb port, the pnp code loads drivers, so verifyu can see it with windows device manager or c:\cmd, then mode <cr>. 
+* do a loop-back test, so ur terminal app like putty or tty, short link TX-RX, ie white to green pins, and type anything, it should echo to screen
+
+
+
+MAX232 
+  
 ## serial uses
 * intel hex file uploader
   * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
@@ -40,25 +56,7 @@ terminal > ascii > binary> serial > latch > BB > buffer
 * DCE serial device w/r/control
 * digital radio tx, https://github.com/SteveJustin1963/tec-RTTY
 
-
-
-## Method
-
-test cable
-* get a USB-TTL cable 
-* has FT232R or PL2303TA inside cable, get from ebay, etc
-* it has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
-* add current limit resistors if needed, but can ignore for 5v system
-* when u plug it into usb port, the pnp code loads drivers, so verifyu can see it with windows device manager or c:\cmd, then mode <cr>. 
-* do a loop-back test, so ur terminal app like putty or tty, short link TX-RX, ie white to green pins, and type anything, it should echo to screen
-
-
-
-//////  * or true serial-serial, use MAX232 chip 
-  
-## Steps
-
-## Test
+ 
 
 ## Report, figures, tables
 
