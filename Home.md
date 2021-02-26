@@ -1,7 +1,7 @@
 doc not finished
 
 ## Introduction
-the tec1 benefits from adding a serial port, as first seen on the DAT add on; a simple bit-bang that emulates an asynchronous block at 2400 baud. input is clipped between two diodes and comes in on a latch, output is is on the speaker bit
+the tec1 benefits from adding a serial port, as first seen on the DAT add on; a simple bit-bang that emulates an asynchronous block at 2400 baud. input is clipped between two diodes and comes in on a latch, output is on the speaker bit
 
 ## Observe and Question 
 with bit-banging done minimally, can we 
