@@ -1,10 +1,10 @@
- ## Introduction
-Investigate Bit Bang Serial for the TEC-1, no UART, only latch
- 
+being modified...
 
+## Introduction
+the tec1 could benefit alot from adding a serial port. a minimalist way is to use bit-banging, emulating a uart in software over 2 data pins on a latch. 
 
 ## Observe and Question 
-bin/hex/ascii transfer useful in addition to keypad entry. whats the easiest hack to transfer to TEC1? bitbang !
+the tec1 has no serial port, can bit-banging be done minimally? are the benefits acceptable compared to using a uart.
 
 
 ## Theory
