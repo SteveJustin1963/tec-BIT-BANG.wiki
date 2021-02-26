@@ -1,4 +1,4 @@
-being modified...
+doc not finished
 
 ## Introduction
 the tec1 could benefit alot from adding a serial port. a minimalist way is to use bit-banging, emulating a uart in software over 2 data pins on a latch. 
