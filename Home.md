@@ -6,16 +6,17 @@ the tec1 benefits from adding a serial port, as first seen on the DAT add on; a 
 ## Observe and Question 
 with bit-banging done minimally, can we 
 * go faster? 
-* can it to work with other apps, such as forth, 
-* range of apps to work with
-* when do we need to swap to a uart? 
+* work with other apps, eg forth? 
+* what other apps ?
+* when is uart better? 
 * compare to other bit bangs.
 
 
 ## Theory
 https://en.wikipedia.org/wiki/Bit_banging
 
-terminal > ascii > binary> latch > BB > buffer
+terminal > ascii > binary> serial > latch > BB > buffer
+
 ## code examples  
 * tec_times 1990, serial, https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
 * Southern Cross Computer (tec-1 clone) bitbang code
@@ -42,7 +43,9 @@ terminal > ascii > binary> latch > BB > buffer
 
 
 ## Method
-test between ibm and tec1, get a USB-TTL cable 
+
+test cable
+* get a USB-TTL cable 
 * has FT232R or PL2303TA inside cable, get from ebay, etc
 * it has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
 * add current limit resistors if needed, but can ignore for 5v system
@@ -50,12 +53,10 @@ test between ibm and tec1, get a USB-TTL cable
 * do a loop-back test, so ur terminal app like putty or tty, short link TX-RX, ie white to green pins, and type anything, it should echo to screen
 
 
- 4. connect cable to 2 free ports on TEC-1 and GND,run TTY or PUTTY etc, link com port or USB-TTL-cable to free io line on TEC-1,  
- 
 
-* or true serial-serial, use MAX232 chip 
+//////  * or true serial-serial, use MAX232 chip 
   
-### Steps
+## Steps
 
 ## Test
 
