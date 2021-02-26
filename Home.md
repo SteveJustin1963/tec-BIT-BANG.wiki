@@ -15,7 +15,7 @@ with bit-banging done minimally, can we
 ## Theory
 https://en.wikipedia.org/wiki/Bit_banging
 
-terminal > ascii > binary> latch > byte > buffer
+terminal > ascii > binary> latch > BB > buffer
 ## code examples  
 * tec_times 1990, serial, https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
 * Southern Cross Computer (tec-1 clone) bitbang code
