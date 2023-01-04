@@ -1,3 +1,12 @@
+## early
+Charles "Chuck" Moore is a computer scientist and inventor who is best known for his work on the Forth programming language. He developed Forth in the 1960s and 1970s, and it was initially used on mainframe computers and minicomputers. In the early days of Forth, it was common to use bit-banging techniques to communicate with hardware devices using the mainframe's parallel or serial ports. This allowed users to control the hardware directly from Forth without the need for additional hardware or device drivers. I'm not sure if there is a specific year or time frame that you are interested in, but Chuck Moore has been involved with Forth and its development for many decades.
+
+2019 "Jim Robertson ... Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC and actually had bi-directional bit-banged comms support at multiple baud rates. Therefore these things can be added to any revision without claims that it defeats the legacy scope of the TEC. ... Unfortunately, the source code is actually a barebones reconstruction from a disassembler and lacks comments. However, I tend to be able to read assembler as easy as plain English so it should be fun going through it all again. (Should I mention that I'm somewhat dyslexic?) :) I also found code that reminded me that I had plans to replace the EPROM with an EEPROM and so that new monitors could be "flashed" onboard the TEC. No UV eraser or, ahem, screwdriver required. There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. Anyway, I've only glanced at the code so it all awaits a detailed review when I get home. Should be interesting!" (https://www.facebook.com/groups/AusVintage/search/?query=Interestingly%2C%20I%20found%20proof%20that%20the%20TEC-1&epa=SEARCH_BOX)
+
+
+
+
+
 the tec1 needs a serial port for many reasons and does have it in various forms, seen on the DAT; a simple read port, input is clipped between two diodes and comes in on a latch, output is on the speaker bit. bit bang is slow so a uart chip will speed it up and off load the cpu. 
 
 ## code examples  
@@ -5,47 +14,22 @@ the tec1 needs a serial port for many reasons and does have it in various forms,
 - Southern Cross Computer (tec-1 clone) bitbang code
 - bitbang from http://www.ganssle.com/articles/auart.htm
 - RS2014 serial board
--tec1 bit band ,add a npn and 2 resistors
-
- 
-## Method
-
-test cable
-* get a USB-TTL cable 
-* has FT232R or PL2303TA inside cable, get from ebay, etc
-* it has 4 wires, Red=+5V, Black=GND, White=RXD, Green=TXD (ignore RTS, CTS, DSR)
-* add current limit resistors if needed, but can ignore for 5v system
-* when u plug it into usb port, the pnp code loads drivers, so verifyu can see it with windows device manager or c:\cmd, then mode <cr>. 
-* do a loop-back test, so ur terminal app like putty or tty, short link TX-RX, ie white to green pins, and type anything, it should echo to screen
-
-
-
-MAX232 
+- tec1 bit band ,add a npn and 2 resistors
+- the pc side is supported with an old com port or a USB-TTL cable that has embedded FT232R or PL2303TA inside cable, 
+- or use a MAX232 board
   
-## serial uses
-* intel hex file uploader
-  * https://github.com/SteveJustin1963/tec-SERIAL-LOAD
-  * RS2014
-  * https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
-* 3 token forth, https://github.com/SteveJustin1963/tec-3RS
-* serial to firth of forth
-* stream data from app into serial
-* data logging
-* serial video, https://github.com/SteveJustin1963/tec-EYE
-* data logging, https://github.com/SteveJustin1963/tec-DATA-LOG
-* ppp protocol, https://github.com/SteveJustin1963/tec-TCPIP
-* DCE serial device w/r/control
-* digital radio tx, https://github.com/SteveJustin1963/tec-RTTY
-
- 
-
- 
-
-## Inspiration:
-Forth books talk about Chuck using bit bang to get forth running on early mainframes.
-
-
-2019 "Jim Robertson ... Interestingly, I found proof that the TEC-1 actually did support loading and parsing intel HEX files from the PC and actually had bi-directional bit-banged comms support at multiple baud rates. Therefore these things can be added to any revision without claims that it defeats the legacy scope of the TEC. ... Unfortunately, the source code is actually a barebones reconstruction from a disassembler and lacks comments. However, I tend to be able to read assembler as easy as plain English so it should be fun going through it all again. (Should I mention that I'm somewhat dyslexic?) :) I also found code that reminded me that I had plans to replace the EPROM with an EEPROM and so that new monitors could be "flashed" onboard the TEC. No UV eraser or, ahem, screwdriver required. There is code for a 8255 PPI based general purpose EPROM programmer included in the archive. Anyway, I've only glanced at the code so it all awaits a detailed review when I get home. Should be interesting!" (https://www.facebook.com/groups/AusVintage/search/?query=Interestingly%2C%20I%20found%20proof%20that%20the%20TEC-1&epa=SEARCH_BOX)
+## uses
+- intel hex file uploader
+  - https://github.com/SteveJustin1963/tec-SERIAL-LOAD
+  - RS2014
+  - https://github.com/SteveJustin1963/tec-Southern-Cross-Computer
+- forth over serial, firth of forth, mint
+- stream in or out to app 
+- serial video, https://github.com/SteveJustin1963/tec-EYE
+- data logging, https://github.com/SteveJustin1963/tec-DATA-LOG
+- ppp protocol, https://github.com/SteveJustin1963/tec-TCPIP
+- DCE serial device w/r/control
+- digital radio tx, https://github.com/SteveJustin1963/tec-RTTY
 
 
 ## Iterate 
